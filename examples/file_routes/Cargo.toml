@@ -13,7 +13,7 @@ workspace = true
 rok-ui = { path = "../..", features = ["router", "query"] }
 
 [dev-dependencies]
-gpui = { version = "0.2.2", features = ["test-support"] }
+gpui = { version = "0.3.0", features = ["test-support"] }
 
 [build-dependencies]
 rok-ui-build = { path = "../../rok-ui-build" }
